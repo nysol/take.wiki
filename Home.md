@@ -11,3 +11,4 @@ sudo rake install
 
 [http://www.nysol.jp](http://www.nysol.jp)
 
+[http://research.nii.ac.jp/~uno/codes-j.htm](http://research.nii.ac.jp/~uno/codes-j.htm)
