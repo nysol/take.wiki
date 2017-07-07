@@ -1,4 +1,4 @@
-Welcome to the take wiki!
+# nysol-take rubygems 
 
 # simple install
 rake install
