@@ -1,11 +1,8 @@
 # nysol-take rubygems 
 
 ### simple install
-rake install
 
-or
-
-sudo rake install
+gem install nysol-take
 
 ###  refer
 
