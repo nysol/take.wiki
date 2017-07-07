@@ -1,13 +1,13 @@
 # nysol-take rubygems 
 
-# simple install
+### simple install
 rake install
 
 or
 
 sudo rake install
 
-# refer
+###  refer
 
 [http://www.nysol.jp](http://www.nysol.jp)
 
